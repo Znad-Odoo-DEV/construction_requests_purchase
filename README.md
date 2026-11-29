@@ -1,3 +1,6 @@
+> **Moved.** This code now lives in [odoo-construction-suite](https://github.com/Znad-Odoo-DEV/odoo-construction-suite) (branch `19.0`), with its full history.
+> This repository is archived and is no longer updated.
+
 # Construction Requests / Purchase
 
 Odoo 19 bridge between `construction_requests` and Purchase / Accounting.
